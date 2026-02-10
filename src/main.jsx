@@ -1,6 +1,6 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import { HashRouter } from "react-router-dom";
+import { BrowserRouter } from "react-router-dom";
 import App from "./App";
 import "./App.css";
 import { CartProvider } from "./context/CartContext";
@@ -8,12 +8,12 @@ import { ToastProvider } from "./context/ToastContext";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <HashRouter>
+    <BrowserRouter>
       <CartProvider>
         <ToastProvider>
           <App />
         </ToastProvider>
       </CartProvider>
-    </HashRouter>
+    </BrowserRouter>
   </React.StrictMode>
 );
